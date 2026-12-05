@@ -248,7 +248,7 @@
 <body>
   <div class="header">
     <h1>📊 Integration Suite Dashboard</h1>
-    <div class="meta"><span>📁 <strong>Individual-Org2-for-SAP/cicd-intsuite</strong></span><span>📅 2026-12-04T01:25:32Z</span><span>🌍 <a href="https://dev.integrationsuite.cfapps.jp10.hana.ondemand.com/shell/home" target="_blank" style="color:#58a6ff;text-decoration:none;">DEV</a>, <a href="https://eu1.integrationsuite.cfapps.eu10-003.hana.ondemand.com/shell/home" target="_blank" style="color:#58a6ff;text-decoration:none;">TST</a></span><span>📦 346 BTP packages</span>
+    <div class="meta"><span>📁 <strong>Individual-Org2-for-SAP/cicd-intsuite</strong></span><span>📅 2026-12-05T07:25:55Z</span><span>🌍 <a href="https://dev.integrationsuite.cfapps.jp10.hana.ondemand.com/shell/home" target="_blank" style="color:#58a6ff;text-decoration:none;">DEV</a>, <a href="https://eu1.integrationsuite.cfapps.eu10-003.hana.ondemand.com/shell/home" target="_blank" style="color:#58a6ff;text-decoration:none;">TST</a></span><span>📦 346 BTP packages</span>
     </div>
     <div class="scope-note">ℹ️ This dashboard covers Integration Flow (IFlow) artifacts only. Other artifact types (Value Mappings, Script Collections, etc.) are not included.</div>
     <nav class="page-nav">
@@ -290,7 +290,7 @@
           <div class="sub-label">⚠️ 1 packages with missing IFlows</div>
         </div>
       </div>
-      <div class="alert">⚠️ <strong>Action required:</strong> 345 package(s) and 2798 IFlow(s) found on BTP have no Git deployment configuration.</div>
+      <div class="alert">⚠️ <strong>Action required:</strong> 345 package(s) and 2796 IFlow(s) found on BTP have no Git deployment configuration.</div>
     </div>
     <div class="filter-bar">
       <input type="text" id="searchInput" placeholder="🔍 Filter by package or IFlow name/ID..." onkeyup="filterDashboard()">
@@ -1780,7 +1780,7 @@
       </table>
       </div>
     </div>
-    <div class="package-section collapsed" data-package="BTPWorkshopsampleI334965 BTP Workshop sample_I334965" data-source="btp" data-git-found="false" data-has-nogit-iflows="true" data-missing-envs="true">
+    <div class="package-section collapsed" data-package="BTPWorkshopsampleI334965 BTP Workshop sample_I334965" data-source="btp" data-git-found="false" data-has-nogit-iflows="false" data-missing-envs="true">
       <div class="package-header not-in-git" onclick="togglePackage(this)">
         <h2><span class="toggle-arrow">▶</span> ❓ 📦 BTP Workshop sample_I334965 (<code class="copyable" onclick="showIdMenu(event,'package','BTPWorkshopsampleI334965','','DEV','BTP Workshop sample_I334965','false')" title="Click for options">BTPWorkshopsampleI334965</code>)</h2>
         <div class="meta">❓ <strong>Not found in Git</strong> — This package exists on BTP but has no deployment configuration · 📦 <strong>Not found on:</strong> TST</div>
@@ -1796,36 +1796,7 @@
           </tr>
         </thead>
         <tbody>
-          <tr class="notingit-row" data-iflow="Demo_Scenario2_I334965 Demo_Scenario2_I334965" data-loglevel="">
-            <td class="iflow-name" title="Demo_Scenario2_I334965">❓ Demo_Scenario2_I334965</td>
-            <td class="iflow-id" title="Demo_Scenario2_I334965"><code class="copyable" onclick="showIdMenu(event,'iflow','Demo_Scenario2_I334965','BTPWorkshopsampleI334965','DEV','','','DEV')" title="Click for options">Demo_Scenario2_I334965</code></td>
-            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.0</span></td>
-            <td class="env-not-found" title="Package not found on TST">📦 Not found</td>
-          </tr>
-          <tr class="notingit-row" data-iflow="Demo_Scenario3_I334965 Demo_Scenario3_I334965" data-loglevel="">
-            <td class="iflow-name" title="Demo_Scenario3_I334965">❓ Demo_Scenario3_I334965</td>
-            <td class="iflow-id" title="Demo_Scenario3_I334965"><code class="copyable" onclick="showIdMenu(event,'iflow','Demo_Scenario3_I334965','BTPWorkshopsampleI334965','DEV','','','DEV')" title="Click for options">Demo_Scenario3_I334965</code></td>
-            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.0</span></td>
-            <td class="env-not-found" title="Package not found on TST">📦 Not found</td>
-          </tr>
-          <tr class="notingit-row" data-iflow="Demo_Scenario4_I334965 Demo_Scenario4_I334965" data-loglevel="">
-            <td class="iflow-name" title="Demo_Scenario4_I334965">❓ Demo_Scenario4_I334965</td>
-            <td class="iflow-id" title="Demo_Scenario4_I334965"><code class="copyable" onclick="showIdMenu(event,'iflow','Demo_Scenario4_I334965','BTPWorkshopsampleI334965','DEV','','','')" title="Click for options">Demo_Scenario4_I334965</code></td>
-            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">⚫ N/A</span></td>
-            <td class="env-not-found" title="Package not found on TST">📦 Not found</td>
-          </tr>
-          <tr class="notingit-row" data-iflow="Demo_Scenario_I334965 Demo_Scenario_I334965" data-loglevel="">
-            <td class="iflow-name" title="Demo_Scenario_I334965">❓ Demo_Scenario_I334965</td>
-            <td class="iflow-id" title="Demo_Scenario_I334965"><code class="copyable" onclick="showIdMenu(event,'iflow','Demo_Scenario_I334965','BTPWorkshopsampleI334965','DEV','','','DEV')" title="Click for options">Demo_Scenario_I334965</code></td>
-            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.3</span></td>
-            <td class="env-not-found" title="Package not found on TST">📦 Not found</td>
-          </tr>
-          <tr class="notingit-row" data-iflow="Sample_Flow_I334965 Sample Flow_I334965" data-loglevel="">
-            <td class="iflow-name" title="Sample Flow_I334965">❓ Sample Flow_I334965</td>
-            <td class="iflow-id" title="Sample_Flow_I334965"><code class="copyable" onclick="showIdMenu(event,'iflow','Sample_Flow_I334965','BTPWorkshopsampleI334965','DEV','','','DEV')" title="Click for options">Sample_Flow_I334965</code></td>
-            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.0</span></td>
-            <td class="env-not-found" title="Package not found on TST">📦 Not found</td>
-          </tr>
+          <tr><td colspan="4">⚠️ <em>No IFlows found — package not in Git</em></td></tr>
         </tbody>
       </table>
       </div>
@@ -1846,10 +1817,22 @@
           </tr>
         </thead>
         <tbody>
-          <tr class="notingit-row" data-iflow="Demo_I334965_2 Demo_I334965_2" data-loglevel="">
-            <td class="iflow-name" title="Demo_I334965_2">❓ Demo_I334965_2</td>
-            <td class="iflow-id" title="Demo_I334965_2"><code class="copyable" onclick="showIdMenu(event,'iflow','Demo_I334965_2','BTPWorkshopsampleI3349652','DEV','','','')" title="Click for options">Demo_I334965_2</code></td>
-            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">⚫ N/A</span></td>
+          <tr class="notingit-row" data-iflow="Demo2_I334965_2 Demo2_I334965_2" data-loglevel="">
+            <td class="iflow-name" title="Demo2_I334965_2">❓ Demo2_I334965_2</td>
+            <td class="iflow-id" title="Demo2_I334965_2"><code class="copyable" onclick="showIdMenu(event,'iflow','Demo2_I334965_2','BTPWorkshopsampleI3349652','DEV','','','DEV')" title="Click for options">Demo2_I334965_2</code></td>
+            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.0</span></td>
+            <td class="env-not-found" title="Package not found on TST">📦 Not found</td>
+          </tr>
+          <tr class="notingit-row" data-iflow="Demo3_I334965_3 Demo3_I334965_3" data-loglevel="">
+            <td class="iflow-name" title="Demo3_I334965_3">❓ Demo3_I334965_3</td>
+            <td class="iflow-id" title="Demo3_I334965_3"><code class="copyable" onclick="showIdMenu(event,'iflow','Demo3_I334965_3','BTPWorkshopsampleI3349652','DEV','','','DEV')" title="Click for options">Demo3_I334965_3</code></td>
+            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.0</span></td>
+            <td class="env-not-found" title="Package not found on TST">📦 Not found</td>
+          </tr>
+          <tr class="notingit-row" data-iflow="Demo_I334965_1 Demo_I334965_1" data-loglevel="">
+            <td class="iflow-name" title="Demo_I334965_1">❓ Demo_I334965_1</td>
+            <td class="iflow-id" title="Demo_I334965_1"><code class="copyable" onclick="showIdMenu(event,'iflow','Demo_I334965_1','BTPWorkshopsampleI3349652','DEV','','','DEV')" title="Click for options">Demo_I334965_1</code></td>
+            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.0</span></td>
             <td class="env-not-found" title="Package not found on TST">📦 Not found</td>
           </tr>
         </tbody>
@@ -13583,6 +13566,12 @@
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.0</span></td>
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">—</span></td>
           </tr>
+          <tr class="notingit-row" data-iflow="test11 test11" data-loglevel="">
+            <td class="iflow-name" title="test11">❓ test11</td>
+            <td class="iflow-id" title="test11"><code class="copyable" onclick="showIdMenu(event,'iflow','test11','I5448622026','DEV','','','')" title="Click for options">test11</code></td>
+            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">⚫ N/A</span></td>
+            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">—</span></td>
+          </tr>
           <tr class="notingit-row" data-iflow="test_S4_JYUCYU_100 test_S4_JYUCYU_100" data-loglevel="">
             <td class="iflow-name" title="test_S4_JYUCYU_100">❓ test_S4_JYUCYU_100</td>
             <td class="iflow-id" title="test_S4_JYUCYU_100"><code class="copyable" onclick="showIdMenu(event,'iflow','test_S4_JYUCYU_100','I5448622026','DEV','','','')" title="Click for options">test_S4_JYUCYU_100</code></td>
@@ -13807,22 +13796,22 @@
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.0</span></td>
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">—</span></td>
           </tr>
-          <tr class="notingit-row" data-iflow="Change_Character_code Change Character code" data-loglevel="">
-            <td class="iflow-name" title="Change Character code">❓ Change Character code</td>
+          <tr class="error-row" data-iflow="Change_Character_code Change Character code" data-loglevel="">
+            <td class="iflow-name" title="Change Character code">🔴 Change Character code</td>
             <td class="iflow-id" title="Change_Character_code"><code class="copyable" onclick="showIdMenu(event,'iflow','Change_Character_code','I558965','DEV','','','DEV')" title="Click for options">Change_Character_code</code></td>
-            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.0</span></td>
+            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">🔴 ERROR v1.0.0</span></td>
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">—</span></td>
           </tr>
-          <tr class="notingit-row" data-iflow="Change_Character_code_SJIStoIBM1047 Change Character code SJIStoIBM1047" data-loglevel="">
-            <td class="iflow-name" title="Change Character code SJIStoIBM1047">❓ Change Character code SJIStoIBM1047</td>
+          <tr class="error-row" data-iflow="Change_Character_code_SJIStoIBM1047 Change Character code SJIStoIBM1047" data-loglevel="">
+            <td class="iflow-name" title="Change Character code SJIStoIBM1047">🔴 Change Character code SJIStoIBM1047</td>
             <td class="iflow-id" title="Change_Character_code_SJIStoIBM1047"><code class="copyable" onclick="showIdMenu(event,'iflow','Change_Character_code_SJIStoIBM1047','I558965','DEV','','','DEV')" title="Click for options">Change_Character_code_SJIStoIBM1047</code></td>
-            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.3</span></td>
+            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">🔴 ERROR v1.0.3</span></td>
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">—</span></td>
           </tr>
-          <tr class="notingit-row" data-iflow="Change_Character_code2 Change Character code SJIStoUTF8" data-loglevel="">
-            <td class="iflow-name" title="Change Character code SJIStoUTF8">❓ Change Character code SJIStoUTF8</td>
+          <tr class="error-row" data-iflow="Change_Character_code2 Change Character code SJIStoUTF8" data-loglevel="">
+            <td class="iflow-name" title="Change Character code SJIStoUTF8">🔴 Change Character code SJIStoUTF8</td>
             <td class="iflow-id" title="Change_Character_code2"><code class="copyable" onclick="showIdMenu(event,'iflow','Change_Character_code2','I558965','DEV','','','DEV')" title="Click for options">Change_Character_code2</code></td>
-            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.3</span></td>
+            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">🔴 ERROR v1.0.3</span></td>
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">—</span></td>
           </tr>
           <tr class="notingit-row" data-iflow="Demo_INPEXsama Demo_ODATAtoGoogleDrive" data-loglevel="">
@@ -14269,10 +14258,10 @@
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v2.0.36</span></td>
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">—</span></td>
           </tr>
-          <tr class="notingit-row" data-iflow="test_CamelCharset_copy test_CamelCharset_copy" data-loglevel="">
-            <td class="iflow-name" title="test_CamelCharset_copy">❓ test_CamelCharset_copy</td>
+          <tr class="error-row" data-iflow="test_CamelCharset_copy test_CamelCharset_copy" data-loglevel="">
+            <td class="iflow-name" title="test_CamelCharset_copy">🔴 test_CamelCharset_copy</td>
             <td class="iflow-id" title="test_CamelCharset_copy"><code class="copyable" onclick="showIdMenu(event,'iflow','test_CamelCharset_copy','I558965','DEV','','','DEV')" title="Click for options">test_CamelCharset_copy</code></td>
-            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.0</span></td>
+            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">🔴 ERROR v1.0.0</span></td>
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">—</span></td>
           </tr>
         </tbody>
