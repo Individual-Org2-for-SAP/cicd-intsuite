@@ -248,7 +248,7 @@
 <body>
   <div class="header">
     <h1>📊 Integration Suite Dashboard</h1>
-    <div class="meta"><span>📁 <strong>Individual-Org2-for-SAP/cicd-intsuite</strong></span><span>📅 2026-12-06T07:22:21Z</span><span>🌍 <a href="https://dev.integrationsuite.cfapps.jp10.hana.ondemand.com/shell/home" target="_blank" style="color:#58a6ff;text-decoration:none;">DEV</a>, <a href="https://eu1.integrationsuite.cfapps.eu10-003.hana.ondemand.com/shell/home" target="_blank" style="color:#58a6ff;text-decoration:none;">TST</a></span><span>📦 346 BTP packages</span>
+    <div class="meta"><span>📁 <strong>Individual-Org2-for-SAP/cicd-intsuite</strong></span><span>📅 2026-12-07T08:01:28Z</span><span>🌍 <a href="https://dev.integrationsuite.cfapps.jp10.hana.ondemand.com/shell/home" target="_blank" style="color:#58a6ff;text-decoration:none;">DEV</a>, <a href="https://eu1.integrationsuite.cfapps.eu10-003.hana.ondemand.com/shell/home" target="_blank" style="color:#58a6ff;text-decoration:none;">TST</a></span><span>📦 347 BTP packages</span>
     </div>
     <div class="scope-note">ℹ️ This dashboard covers Integration Flow (IFlow) artifacts only. Other artifact types (Value Mappings, Script Collections, etc.) are not included.</div>
     <nav class="page-nav">
@@ -276,21 +276,21 @@
       <h2>📈 Summary</h2>
       <div class="summary-grid">
         <div class="summary-card" data-card-filter="btp" onclick="toggleCardFilter('btp')">
-          <div class="number">346</div>
+          <div class="number">347</div>
           <div class="label">BTP Packages</div>
         </div>
         <div class="summary-card" data-card-filter="not-all-envs" onclick="toggleCardFilter('not-all-envs')">
-          <div class="number">311</div>
+          <div class="number">312</div>
           <div class="label">Not on All Environments</div>
         </div>
         <div class="summary-card" data-card-filter="git-issues" onclick="toggleCardFilter('git-issues')">
-          <div class="number">346</div>
+          <div class="number">347</div>
           <div class="label">Git Config Issues</div>
-          <div class="sub-label">🔴 345 packages missing entirely</div>
+          <div class="sub-label">🔴 346 packages missing entirely</div>
           <div class="sub-label">⚠️ 1 packages with missing IFlows</div>
         </div>
       </div>
-      <div class="alert">⚠️ <strong>Action required:</strong> 345 package(s) and 2796 IFlow(s) found on BTP have no Git deployment configuration.</div>
+      <div class="alert">⚠️ <strong>Action required:</strong> 346 package(s) and 2799 IFlow(s) found on BTP have no Git deployment configuration.</div>
     </div>
     <div class="filter-bar">
       <input type="text" id="searchInput" placeholder="🔍 Filter by package or IFlow name/ID..." onkeyup="filterDashboard()">
@@ -4224,6 +4224,44 @@
             <td class="iflow-name" title="S4HANAtoSFTP">❓ S4HANAtoSFTP</td>
             <td class="iflow-id" title="S4HANAtoSFTP"><code class="copyable" onclick="showIdMenu(event,'iflow','S4HANAtoSFTP','Demo20240604','DEV','','','DEV')" title="Click for options">S4HANAtoSFTP</code></td>
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.0</span></td>
+            <td class="env-not-found" title="Package not found on TST">📦 Not found</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <div class="package-section collapsed" data-package="DemoAIAgentforSAPIntegrationSuite Demo - AI Agent for SAP Integration Suite" data-source="btp" data-git-found="false" data-has-nogit-iflows="true" data-missing-envs="true">
+      <div class="package-header not-in-git" onclick="togglePackage(this)">
+        <h2><span class="toggle-arrow">▶</span> ❓ 📦 Demo - AI Agent for SAP Integration Suite (<code class="copyable" onclick="showIdMenu(event,'package','DemoAIAgentforSAPIntegrationSuite','','DEV','Demo - AI Agent for SAP Integration Suite','false')" title="Click for options">DemoAIAgentforSAPIntegrationSuite</code>)</h2>
+        <div class="meta">❓ <strong>Not found in Git</strong> — This package exists on BTP but has no deployment configuration · 📦 <strong>Not found on:</strong> TST</div>
+      </div>
+      <div class="package-body">
+      <table>
+        <thead>
+          <tr>
+            <th>IFlow Name</th>
+            <th>IFlow ID</th>
+            <th><a href="https://dev.integrationsuite.cfapps.jp10.hana.ondemand.com/shell/home" target="_blank" style="color:var(--accent-blue);text-decoration:none;">DEV</a><br><sub>Deploy · LogLevel · Runtime</sub></th>
+            <th><a href="https://eu1.integrationsuite.cfapps.eu10-003.hana.ondemand.com/shell/home" target="_blank" style="color:var(--accent-blue);text-decoration:none;">TST</a><br><sub>Deploy · LogLevel · Runtime</sub></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="notingit-row" data-iflow="Demo_-_AI_-_iFlow_Documentation Demo - AI - iFlow Documentation" data-loglevel="">
+            <td class="iflow-name" title="Demo - AI - iFlow Documentation">❓ Demo - AI - iFlow Documentation</td>
+            <td class="iflow-id" title="Demo_-_AI_-_iFlow_Documentation"><code class="copyable" onclick="showIdMenu(event,'iflow','Demo_-_AI_-_iFlow_Documentation','DemoAIAgentforSAPIntegrationSuite','DEV','','','')" title="Click for options">Demo_-_AI_-_iFlow_Documentation</code></td>
+            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">⚫ N/A</span></td>
+            <td class="env-not-found" title="Package not found on TST">📦 Not found</td>
+          </tr>
+          <tr class="notingit-row" data-iflow="Demo_-_AI_-_iFlow_Documentation2 Demo - AI - iFlow Documentation2" data-loglevel="">
+            <td class="iflow-name" title="Demo - AI - iFlow Documentation2">❓ Demo - AI - iFlow Documentation2</td>
+            <td class="iflow-id" title="Demo_-_AI_-_iFlow_Documentation2"><code class="copyable" onclick="showIdMenu(event,'iflow','Demo_-_AI_-_iFlow_Documentation2','DemoAIAgentforSAPIntegrationSuite','DEV','','','DEV')" title="Click for options">Demo_-_AI_-_iFlow_Documentation2</code></td>
+            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.2</span></td>
+            <td class="env-not-found" title="Package not found on TST">📦 Not found</td>
+          </tr>
+          <tr class="notingit-row" data-iflow="Demo_-_AI_-_iFlow_Error_Analysis Demo - AI - iFlow Error Analysis" data-loglevel="">
+            <td class="iflow-name" title="Demo - AI - iFlow Error Analysis">❓ Demo - AI - iFlow Error Analysis</td>
+            <td class="iflow-id" title="Demo_-_AI_-_iFlow_Error_Analysis"><code class="copyable" onclick="showIdMenu(event,'iflow','Demo_-_AI_-_iFlow_Error_Analysis','DemoAIAgentforSAPIntegrationSuite','DEV','','','DEV')" title="Click for options">Demo_-_AI_-_iFlow_Error_Analysis</code></td>
+            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.2</span></td>
             <td class="env-not-found" title="Package not found on TST">📦 Not found</td>
           </tr>
         </tbody>
@@ -9542,10 +9580,10 @@
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">🔴 ERROR v1.0.12</span></td>
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">—</span></td>
           </tr>
-          <tr class="error-row" data-iflow="YdemoCPI2025015 YdemoCPI2025015" data-loglevel="">
-            <td class="iflow-name" title="YdemoCPI2025015">🔴 YdemoCPI2025015</td>
+          <tr class="notingit-row" data-iflow="YdemoCPI2025015 YdemoCPI2025015" data-loglevel="">
+            <td class="iflow-name" title="YdemoCPI2025015">❓ YdemoCPI2025015</td>
             <td class="iflow-id" title="YdemoCPI2025015"><code class="copyable" onclick="showIdMenu(event,'iflow','YdemoCPI2025015','I0383282025','DEV','','','DEV')" title="Click for options">YdemoCPI2025015</code></td>
-            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">🔴 ERROR v1.0.21</span></td>
+            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.21</span></td>
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">—</span></td>
           </tr>
           <tr class="notingit-row" data-iflow="YdemoCPI2025016 YdemoCPI2025016" data-loglevel="">
@@ -13802,10 +13840,10 @@
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">🔴 ERROR v1.0.0</span></td>
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">—</span></td>
           </tr>
-          <tr class="notingit-row" data-iflow="Change_Character_code_SJIStoIBM1047 Change Character code SJIStoIBM1047" data-loglevel="">
-            <td class="iflow-name" title="Change Character code SJIStoIBM1047">❓ Change Character code SJIStoIBM1047</td>
+          <tr class="error-row" data-iflow="Change_Character_code_SJIStoIBM1047 Change Character code SJIStoIBM1047" data-loglevel="">
+            <td class="iflow-name" title="Change Character code SJIStoIBM1047">🔴 Change Character code SJIStoIBM1047</td>
             <td class="iflow-id" title="Change_Character_code_SJIStoIBM1047"><code class="copyable" onclick="showIdMenu(event,'iflow','Change_Character_code_SJIStoIBM1047','I558965','DEV','','','DEV')" title="Click for options">Change_Character_code_SJIStoIBM1047</code></td>
-            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">✅ STARTED v1.0.3</span></td>
+            <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">🔴 ERROR v1.0.3</span></td>
             <td class="env-cell"><span class="row-item">—</span><span class="row-item">—</span><span class="row-item">—</span></td>
           </tr>
           <tr class="error-row" data-iflow="Change_Character_code2 Change Character code SJIStoUTF8" data-loglevel="">
