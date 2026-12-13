@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T14:54:20Z",
+  "generated": "2026-12-13T13:21:28Z",
   "environments": [
     "DEV",
     "TST"
@@ -58354,7 +58354,7 @@
             "DEV": {
               "deploy": null,
               "logLevel": null,
-              "runtimeStatus": "STARTED",
+              "runtimeStatus": "ERROR",
               "runtimeVersion": "1.0.0"
             },
             "TST": {
