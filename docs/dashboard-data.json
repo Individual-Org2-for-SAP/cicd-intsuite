@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T13:21:28Z",
+  "generated": "2026-12-14T13:52:31Z",
   "environments": [
     "DEV",
     "TST"
@@ -17554,8 +17554,8 @@
             "DEV": {
               "deploy": null,
               "logLevel": null,
-              "runtimeStatus": "NOT_DEPLOYED",
-              "runtimeVersion": ""
+              "runtimeStatus": "STARTED",
+              "runtimeVersion": "1.0.0"
             },
             "TST": {
               "deploy": null,
@@ -19882,6 +19882,106 @@
         {
           "id": "ZI026676_04_ZFIT012S01",
           "name": "ZI026676_04_ZFIT012S01",
+          "source": "btp",
+          "hasGitConfig": false,
+          "environments": {
+            "DEV": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": "NOT_DEPLOYED",
+              "runtimeVersion": ""
+            },
+            "TST": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": null,
+              "runtimeVersion": null
+            }
+          }
+        },
+        {
+          "id": "ZI026676_05_Z_MI_ZMMT192S01",
+          "name": "ZI026676_05_Z_MI_ZMMT192S01",
+          "source": "btp",
+          "hasGitConfig": false,
+          "environments": {
+            "DEV": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": "NOT_DEPLOYED",
+              "runtimeVersion": ""
+            },
+            "TST": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": null,
+              "runtimeVersion": null
+            }
+          }
+        },
+        {
+          "id": "ZI026676_06_Z_SI_ZFIT301_03793_01_S",
+          "name": "ZI026676_06_Z_SI_ZFIT301_03793_01_S",
+          "source": "btp",
+          "hasGitConfig": false,
+          "environments": {
+            "DEV": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": "NOT_DEPLOYED",
+              "runtimeVersion": ""
+            },
+            "TST": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": null,
+              "runtimeVersion": null
+            }
+          }
+        },
+        {
+          "id": "ZI026676_07_Z_MI_ZSDT003S01",
+          "name": "ZI026676_07_Z_MI_ZSDT003S01",
+          "source": "btp",
+          "hasGitConfig": false,
+          "environments": {
+            "DEV": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": "NOT_DEPLOYED",
+              "runtimeVersion": ""
+            },
+            "TST": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": null,
+              "runtimeVersion": null
+            }
+          }
+        },
+        {
+          "id": "ZI026676_08_Z_MI_ZMMT056S02",
+          "name": "ZI026676_08_Z_MI_ZMMT056S02",
+          "source": "btp",
+          "hasGitConfig": false,
+          "environments": {
+            "DEV": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": "NOT_DEPLOYED",
+              "runtimeVersion": ""
+            },
+            "TST": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": null,
+              "runtimeVersion": null
+            }
+          }
+        },
+        {
+          "id": "Zi026676_07_2_Z_MI_ZSDT003S01",
+          "name": "Zi026676_07_2_Z_MI_ZSDT003S01",
           "source": "btp",
           "hasGitConfig": false,
           "environments": {
