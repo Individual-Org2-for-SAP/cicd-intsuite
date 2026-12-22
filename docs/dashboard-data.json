@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T05:22:02Z",
+  "generated": "2026-12-22T06:37:01Z",
   "environments": [
     "DEV",
     "TST"
@@ -45565,6 +45565,100 @@
       "iflows": []
     },
     {
+      "id": "ISWorkshopI586734",
+      "name": "IS Workshop I586734",
+      "source": "btp",
+      "foundOnEnvironments": [
+        "DEV"
+      ],
+      "gitConfig": {
+        "found": false,
+        "jsonFormat": null
+      },
+      "iflows": [
+        {
+          "id": "Demo_Scenario2_I586734",
+          "name": "Demo_Scenario2_I586734",
+          "source": "btp",
+          "hasGitConfig": false,
+          "environments": {
+            "DEV": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": "STARTED",
+              "runtimeVersion": "1.0.0"
+            },
+            "TST": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": null,
+              "runtimeVersion": null
+            }
+          }
+        },
+        {
+          "id": "S4HANA_Order_Confirmation_to_REST_API_via_JMS",
+          "name": "S4HANA Order Confirmation to REST API via JMS",
+          "source": "btp",
+          "hasGitConfig": false,
+          "environments": {
+            "DEV": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": "NOT_DEPLOYED",
+              "runtimeVersion": ""
+            },
+            "TST": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": null,
+              "runtimeVersion": null
+            }
+          }
+        },
+        {
+          "id": "SFTP_CSV_to_S4HANA_IDoc_ORDERS05",
+          "name": "SFTP CSV to S4HANA IDoc ORDERS05",
+          "source": "btp",
+          "hasGitConfig": false,
+          "environments": {
+            "DEV": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": "NOT_DEPLOYED",
+              "runtimeVersion": ""
+            },
+            "TST": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": null,
+              "runtimeVersion": null
+            }
+          }
+        },
+        {
+          "id": "SuccessFactors_To_S4HANA_Router_With_Groovy",
+          "name": "SuccessFactors To S4HANA Router With Groovy",
+          "source": "btp",
+          "hasGitConfig": false,
+          "environments": {
+            "DEV": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": "NOT_DEPLOYED",
+              "runtimeVersion": ""
+            },
+            "TST": {
+              "deploy": null,
+              "logLevel": null,
+              "runtimeStatus": null,
+              "runtimeVersion": null
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "IntegrationFlowDesignGuidelinesScriptingGuidelines",
       "name": "Integration Flow Design Guidelines - Scripting Guidelines",
       "source": "btp",
@@ -61297,8 +61391,8 @@
     }
   ],
   "summary": {
-    "btpPackageCount": 350,
+    "btpPackageCount": 351,
     "gitOnlyPackageCount": 0,
-    "totalPackageCount": 350
+    "totalPackageCount": 351
   }
 }
