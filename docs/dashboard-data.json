@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T06:37:01Z",
+  "generated": "2026-12-23T05:58:46Z",
   "environments": [
     "DEV",
     "TST"
@@ -3664,7 +3664,7 @@
             "DEV": {
               "deploy": null,
               "logLevel": null,
-              "runtimeStatus": "STARTED",
+              "runtimeStatus": "ERROR",
               "runtimeVersion": "1.0.2"
             },
             "TST": {
@@ -3684,7 +3684,7 @@
             "DEV": {
               "deploy": null,
               "logLevel": null,
-              "runtimeStatus": "ERROR",
+              "runtimeStatus": "STARTED",
               "runtimeVersion": "1.0.2"
             },
             "TST": {
@@ -27028,7 +27028,7 @@
             "DEV": {
               "deploy": null,
               "logLevel": null,
-              "runtimeStatus": "STARTED",
+              "runtimeStatus": "ERROR",
               "runtimeVersion": "1.0.6"
             },
             "TST": {
@@ -31086,7 +31086,7 @@
             "DEV": {
               "deploy": null,
               "logLevel": null,
-              "runtimeStatus": "ERROR",
+              "runtimeStatus": "STARTED",
               "runtimeVersion": "1.0.6"
             },
             "TST": {
@@ -37985,7 +37985,7 @@
             "DEV": {
               "deploy": null,
               "logLevel": null,
-              "runtimeStatus": "ERROR",
+              "runtimeStatus": "STARTED",
               "runtimeVersion": "1.0.3"
             },
             "TST": {
@@ -38005,7 +38005,7 @@
             "DEV": {
               "deploy": null,
               "logLevel": null,
-              "runtimeStatus": "ERROR",
+              "runtimeStatus": "STARTED",
               "runtimeVersion": "1.0.3"
             },
             "TST": {
@@ -39505,7 +39505,7 @@
             "DEV": {
               "deploy": null,
               "logLevel": null,
-              "runtimeStatus": "ERROR",
+              "runtimeStatus": "STARTED",
               "runtimeVersion": "1.0.0"
             },
             "TST": {
@@ -47489,6 +47489,19 @@
     {
       "id": "MicrosoftTeamsAdapterforSAPIntegrationSuite",
       "name": "Microsoft Teams Adapter for SAP Integration Suite",
+      "source": "btp",
+      "foundOnEnvironments": [
+        "DEV"
+      ],
+      "gitConfig": {
+        "found": false,
+        "jsonFormat": null
+      },
+      "iflows": []
+    },
+    {
+      "id": "MigrationAssessment202612",
+      "name": "Migration Assessment 202612",
       "source": "btp",
       "foundOnEnvironments": [
         "DEV"
@@ -58748,7 +58761,7 @@
             "DEV": {
               "deploy": null,
               "logLevel": null,
-              "runtimeStatus": "ERROR",
+              "runtimeStatus": "STARTED",
               "runtimeVersion": "1.0.0"
             },
             "TST": {
@@ -61391,8 +61404,8 @@
     }
   ],
   "summary": {
-    "btpPackageCount": 351,
+    "btpPackageCount": 352,
     "gitOnlyPackageCount": 0,
-    "totalPackageCount": 351
+    "totalPackageCount": 352
   }
 }
