@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T06:10:46Z",
+  "generated": "2026-12-25T05:53:11Z",
   "environments": [
     "DEV",
     "TST"
@@ -47225,6 +47225,19 @@
       ]
     },
     {
+      "id": "KFujiharaMCPTest",
+      "name": "KFujihara MCP Test",
+      "source": "btp",
+      "foundOnEnvironments": [
+        "DEV"
+      ],
+      "gitConfig": {
+        "found": false,
+        "jsonFormat": null
+      },
+      "iflows": []
+    },
+    {
       "id": "KYONEO",
       "name": "KYONEO_trial",
       "source": "btp",
@@ -59373,6 +59386,19 @@
       ]
     },
     {
+      "id": "ZMY_TEST_MCP_IBP",
+      "name": "ZMY_TEST_MCP_IBP",
+      "source": "btp",
+      "foundOnEnvironments": [
+        "DEV"
+      ],
+      "gitConfig": {
+        "found": false,
+        "jsonFormat": null
+      },
+      "iflows": []
+    },
+    {
       "id": "ZRHTest",
       "name": "ZRHTest",
       "source": "btp",
@@ -61464,8 +61490,8 @@
     }
   ],
   "summary": {
-    "btpPackageCount": 352,
+    "btpPackageCount": 354,
     "gitOnlyPackageCount": 0,
-    "totalPackageCount": 352
+    "totalPackageCount": 354
   }
 }
